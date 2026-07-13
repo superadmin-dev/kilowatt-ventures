@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" role="img" aria-label="Kilowatt Ventures">
+  <circle cx="250" cy="250" r="200" fill="#FBD75F"/>
+  <g fill="#FFFFFF">
+    <path d="M250 88 L318 156 L288 156 L250 118 L212 156 L182 156 Z"/>
+    <path d="M250 148 L318 216 L288 216 L250 178 L212 216 L182 216 Z"/>
+    <path d="M250 208 L318 276 L288 276 L250 238 L212 276 L182 276 Z"/>
+  </g>
+  <text x="250" y="330" text-anchor="middle" font-family="Montserrat, Helvetica, Arial, sans-serif" font-size="46" font-weight="600" letter-spacing="9" fill="#111111">KILOWATT</text>
+  <text x="250" y="372" text-anchor="middle" font-family="Montserrat, Helvetica, Arial, sans-serif" font-size="25" font-weight="500" letter-spacing="7" fill="#111111">VENTURES</text>
+</svg>
